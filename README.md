@@ -6,6 +6,9 @@ instrumentos las sustentan. La cobertura actual incluye Arica y Parinacota,
 Tarapacá, Antofagasta, Atacama, Valparaíso, Metropolitana de Santiago y
 Libertador General Bernardo O'Higgins.
 
+MIRA publica metadatos de disponibilidad por estación y variable. La exportación
+del dashboard contiene filas del catálogo, no series de observaciones.
+
 ## Dashboard
 
 El sitio estático se encuentra en [`dashboard/dist`](dashboard/dist). Permite

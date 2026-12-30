@@ -51,7 +51,7 @@ tipo `https://usuario.github.io/repositorio/`.
   detalle y descarga CSV;
 - detalle de las series seleccionadas de cada estación;
 - tabla de estaciones y matriz red × variable;
-- descarga CSV de las series filtradas, codificada en UTF-8 con BOM y separada
+- exportación CSV de los metadatos filtrados, codificada en UTF-8 con BOM y separada
   por punto y coma para abrirla directamente en Excel con configuración regional
   chilena; las comas dentro de los nombres se conservan como texto;
 - capas opcionales de regiones, comunas y red vial.
