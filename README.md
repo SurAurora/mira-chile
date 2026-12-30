@@ -30,7 +30,10 @@ La publicación en GitHub Pages se realiza automáticamente mediante
 Los CSV principales están en la raíz. La evidencia reproducible se conserva
 localmente en `datos_originales/` y las guías de descarga en `fuentes/`. La
 carpeta `datos_originales/` está excluida de Git para no publicar descargas
-brutas. El catastro SACLIM original está en:
+brutas. La red de <https://www.agromet.cl/> tiene su propio
+[`script de consulta`](scripts/descargar_agromet_cl.py) y su propia
+[`guía`](fuentes/agromet_cl/README.md); es distinta de `agrometeorologia.cl`.
+El catastro SACLIM original está en:
 
 `datos_originales/dmc/CatastrodeEstacionesdelSistemaSACLIM_2026-10-31_15_25.xls`
 
